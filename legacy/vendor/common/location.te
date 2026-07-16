@@ -1,3 +1,4 @@
+type xtra_control_prop, property_type;
 # Copyright (c) 2019, The Linux Foundation. All rights reserved.
 #
 # Redistribution and use in source and binary forms, with or without
